@@ -74,6 +74,7 @@ Coming Soon
 ## 📁 Directories
 
 - [**Crunchbase**](https://www.crunchbase.com/)
+- [SERP AI](https://neocortexai.in/serp-ai) - Chrome extension for analyzing Google SERPs, tracking keyword rankings, and auditing on-page SEO signals.
   ![](https://img.shields.io/badge/Level-Easy-green)
   ![](https://img.shields.io/badge/Free-blue)
   - Platform for finding business information about private and public companies, including funding and investment information, founding members, and industry trends.
